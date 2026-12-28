@@ -20,3 +20,6 @@ local.properties
 # Generated files
 captures/
 .DS_Store
+
+# Private Arduino credentials
+arduino/secrets.h
