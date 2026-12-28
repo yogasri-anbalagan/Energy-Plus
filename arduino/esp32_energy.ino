@@ -1,14 +1,7 @@
 #include <WiFi.h>
 #include <Firebase_ESP_Client.h>
 #include <time.h>
-
-// ================= WIFI =================
-#define WIFI_SSID "Yogasri"
-#define WIFI_PASSWORD "12345678"
-
-// ============== FIREBASE ===============
-#define API_KEY "AIzaSyDuvqKzuflwC6Xo7OstSxdC0vmZvRT6Kf4"
-#define DATABASE_URL "https://tuyatestapp-720f4-default-rtdb.asia-southeast1.firebasedatabase.app/"
+#include "secrets.h"
 
 // ================= PINS =================
 #define RELAY_PIN 26
